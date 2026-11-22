@@ -3,46 +3,46 @@
 window.MUSKINTEL_DATA = {
  "meta": {
   "schema_version": 2,
-  "generated_at": "2026-11-15T10:02:08+08:00",
+  "generated_at": "2026-11-22T10:29:34+08:00",
   "generator": "GitHub Actions · scripts/update.py",
   "note": "种子数据校准至2026-07-05；v2起由GitHub Actions全自动核实入库（规则R1-R6见scripts/update.py）",
-  "c_archive_count": 1679
+  "c_archive_count": 1688
  },
  "market": {
-  "asof": "2026-11-15",
+  "asof": "2026-11-22",
   "quotes": [
    {
     "sym": "TSLA",
     "name": "Tesla",
-    "price": 390.22,
-    "chg": 8.93,
+    "price": 345.82,
+    "chg": -11.38,
     "mcap": "≈$1.26T",
-    "src": "Yahoo 2026-11-15",
+    "src": "Yahoo 2026-11-22",
     "status": "green"
    },
    {
     "sym": "SPCX",
     "name": "SpaceX(含xAI)",
-    "price": 139.11,
-    "chg": 3.6,
+    "price": 127.79,
+    "chg": -8.14,
     "note": "2026-06-12 IPO 发行价≈$135",
-    "src": "Yahoo 2026-11-15",
+    "src": "Yahoo 2026-11-22",
     "status": "green"
    },
    {
     "sym": "BTC-USD",
     "name": "Bitcoin",
-    "price": 62569.42,
-    "chg": -15.41,
-    "src": "Yahoo 2026-11-15",
+    "price": 59708.99,
+    "chg": -5.2,
+    "src": "Yahoo 2026-11-22",
     "status": "green"
    },
    {
     "sym": "DOGE-USD",
     "name": "Dogecoin",
-    "price": 0.056,
-    "chg": -17.04,
-    "src": "Yahoo 2026-11-15",
+    "price": 0.0549,
+    "chg": -6.69,
+    "src": "Yahoo 2026-11-22",
     "status": "green"
    }
   ],
@@ -531,6 +531,10 @@ window.MUSKINTEL_DATA = {
     {
      "d": "2026-11-15",
      "c": 390.22
+    },
+    {
+     "d": "2026-11-22",
+     "c": 345.82
     }
    ],
    "SPCX": [
@@ -1017,6 +1021,10 @@ window.MUSKINTEL_DATA = {
     {
      "d": "2026-11-15",
      "c": 139.11
+    },
+    {
+     "d": "2026-11-22",
+     "c": 127.79
     }
    ],
    "BTC-USD": [
@@ -1503,6 +1511,10 @@ window.MUSKINTEL_DATA = {
     {
      "d": "2026-11-15",
      "c": 62569.42
+    },
+    {
+     "d": "2026-11-22",
+     "c": 59708.99
     }
    ],
    "DOGE-USD": [
@@ -1989,6 +2001,10 @@ window.MUSKINTEL_DATA = {
     {
      "d": "2026-11-15",
      "c": 0.056
+    },
+    {
+     "d": "2026-11-22",
+     "c": 0.0549
     }
    ]
   }
@@ -2673,7 +2689,7 @@ window.MUSKINTEL_DATA = {
    "items": [
     {
      "k": "招聘岗位计数(按公司×职能)",
-     "v": "SpaceX 2756 · xAI 296 在招（2026-11-15；Tesla 无免费接口）",
+     "v": "SpaceX 2845 · xAI 299 在招（2026-11-22；Tesla 无免费接口）",
      "st": "green",
      "src": "Greenhouse API·每周自动",
      "feeds": [
@@ -2777,7 +2793,7 @@ window.MUSKINTEL_DATA = {
     },
     {
      "k": "FEC捐款流向",
-     "v": "近90天 $263,466,369／15笔，最新 2026-09-30（A:FEC）",
+     "v": "近90天 $237,966,369／13笔，最新 2026-09-30（A:FEC）",
      "st": "green",
      "src": "FEC API·每周自动(试点)",
      "feeds": [
@@ -3256,7 +3272,7 @@ window.MUSKINTEL_DATA = {
   }
  },
  "health": {
-  "last_run": "2026-11-15 10:02",
+  "last_run": "2026-11-22 10:29",
   "sources": {
    "yahoo": "green",
    "edgar": "green",
@@ -3277,135 +3293,31 @@ window.MUSKINTEL_DATA = {
  "launches": [
   {
    "name": "Falcon 9 Block 5 | USSF-317",
-   "net": "2026-11-18T03:14:00Z",
-   "status": "Go for Launch"
+   "net": "2026-11-21T04:20:35Z",
+   "status": "Launch Successful"
   },
   {
    "name": "Falcon 9 Block 5 | NROL-136",
-   "net": "2026-11-21T12:30:00Z",
+   "net": "2026-11-22T12:23:56Z",
    "status": "Go for Launch"
   },
   {
    "name": "Falcon 9 Block 5 | USSF-266",
-   "net": "2026-11-23T16:04:00Z",
+   "net": "2026-11-24T15:55:00Z",
+   "status": "Go for Launch"
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-380",
+   "net": "2026-11-29T04:39:00Z",
    "status": "Go for Launch"
   },
   {
    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-   "net": "2026-11-29T15:47:00Z",
+   "net": "2026-11-29T15:50:00Z",
    "status": "Go for Launch"
-  },
-  {
-   "name": "Falcon 9 Block 5 | NROL-195",
-   "net": "2026-11-30T00:00:00Z",
-   "status": "To Be Determined"
   }
  ],
  "audit": [
-  {
-   "ts": "2026-10-18",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "巴克莱押注 12 月特斯拉与 SpaceX合并！预测市场却仅给19%概率 港美股资讯 - hstong.com",
-   "src": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEZW1yS1RoVlBGdGZzOFc4UXNleWljT1V6VTRFcnRiTk1odUZYUkFrYVdwdFZmMXJqNEZWTWdmYnV2eVlXZ2ZPS0pZWEF1MXhHRjhhazhZU0pFM0JHNlI2UFhn?oc=5"
-  },
-  {
-   "ts": "2026-10-18",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "特斯拉新款Roadster推迟近十年后“起飞” - 华尔街日报中文网",
-   "src": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfM1kzTHh3Qm5WQVNiX19ZWVdweklnVDQ5dkdraFpwOU5HTVFzMDNDcXR2WGJpc2VKTzdUcFJfcm5ZSEN4TDNrdEZjMXRicnBZamhBWWlNMFE2b3huWXVSQVdYenZMcXRQVVlyUThn?oc=5"
-  },
-  {
-   "ts": "2026-10-18",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "马斯克豪言：不懂造芯片，也要让特斯拉和SpaceX超越所有芯片制造商 - Yellow.com",
-   "src": "https://news.google.com/rss/articles/CBMisANBVV95cUxQb1JJM1pxa3ZiM0tyNmYtdHdBSWFCTzVCLW1PS0lwTFBTZmRmRGZDTWZnczlhM2dRS0NUS21IYlU3TGxtZm1jX1dNUDFpV056MGo0SmVKS1dMU1NERzdpRWtqbW9EU1ZadW1RbUJuY2xzZ3c0M1VsdmEzNVlzUmRCbXBEdkRpaHctUlJ5dXZueVQ4djZRSkc2V2Mxc1lYX2FDV3hSTnBsbHExVjA2YnFwMjlGMGN5QzU1MlZqR244MU9tUndwSUh0bE53YW5MRUptQVA2aFluOFlBcGdaUWpaOG92djRxMDMwUUloTnljeVpmUlB0SF80VjdYR0t2N3hfWlItT1NTQVJaSTlsR21DOGlkMmNWYTlJc05fT1htUUVGRFhGYlA4RWVRYWphcWF1VW5ubXhIc2JQVTR0VDVqX1JibjZPZHJ6VkNCcG9DUWlDMGNTSlVqUGxScF90bzVBdDZ5OU9WMWZUd0hDLURYREV1SERDVnBoVFE2Mm11NUV1Sm9KRjFhdmZndkxxRmg2aUFsek1JZVlHeGFLTXNYRExOLXhqYVBIcWlhak5VSG8?oc=5"
-  },
-  {
-   "ts": "2026-10-18",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "Tesla称新一代Roadster将于2028年量产，再陷跳票质疑 - 디지털투데이",
-   "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX25HQzFiUnRtS0FYUE5panFlaTdwdlpsUEhUdWt3Wm10NzFsV0ZPVHdxSW84bW1kdFFxMlluOFh3cld3SlFZWlhTdlJkRHVSUzlRamVYc3p2bGt6U3dIVFVvWGs0OE9LejQ1UWpfZ0tZSFN5QjNhNzhmYmIzNElsT1VZYWtXVFp6V0QwcmRZNUhRSk91T1lOUFpDUXhubnJwenFUNA?oc=5"
-  },
-  {
-   "ts": "2026-10-18",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "人物动态通道 9 条（明细见各人物卡）",
-   "src": ""
-  },
-  {
-   "ts": "2026-10-19",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "Tesla Roadster会飞吗?新车发布,0-60 mph仅0.81秒,可跳跃翻转 - Pasquale Pillitteri",
-   "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOW4xRUhPaUNTam5ZZ0JHSGRXSmdjbXp2M2Fhd2s2d21kSmE0dVk1TGtLNi1NNWFHa1JrWUwyMmt2M25XdnFqRnZyX25xQ3VBdjZqb21KY1pVX1E4RlU3YTRDeXBZbTlZTld3ci0zNmNHZng4TUpMWDNnejdyRHJJcVVRR0FPd3pCOXRDcGZ5bXEtdVB3LWxNRzR1V21GaXFTUEpVT0NXRUV6MW8?oc=5"
-  },
-  {
-   "ts": "2026-10-19",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "人物动态通道 8 条（明细见各人物卡）",
-   "src": ""
-  },
-  {
-   "ts": "2026-10-20",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "马斯克（Elon Musk）刚刚揭示了SpaceX的真实面貌 - 财富号",
-   "src": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1YzR0dGx2TXR0dW1Pc19FdnJOay13RVpFTVVLNnVBNHRtRHRPbUZnelZDMGZlbU4wLS02aDZOY3pmajNIQnlVZWhKdTdPd3hKZnVqSGFaN3BwMWVWalNoWDYtRTV4cUxmZTNR?oc=5"
-  },
-  {
-   "ts": "2026-10-20",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "Elon Musk：“给美国所有孩子每人一股SpaceX股票” - 아시아경제",
-   "src": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wZUFRckpwUk95amdoTzVWM3JjVEFObjZxREdIcUJjZEdzSXlDbEh6aGpOVzFSNGtxZG1oNTlYRFVyV1JBSU5XT0toUC1kdUNaaDRIZExfaFctNVNwVGRINGFqaDE?oc=5"
-  },
-  {
-   "ts": "2026-10-20",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "Elon Musk称计划明年向美国18岁以下人群每人赠送1股SpaceX股票 - 디지털투데이",
-   "src": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ3ZTTldCLWh6Tm5LdUN4T1lsRTcxckZGajRrdGtWcHpvaEdtYi16am5mNGtlVzZFcFNLNFlBSGdTYWJqSGdEVmVLSWl6ZTdEaXFHUm02c2FUbXk1MGV5VE05VzRCU043RTk4RlVBeDJTbVMxX3JabE1PRzA3UXNua0xRQjlLeTI0dUo0Xy1SQ0hYcFpwUnlfS3FkamREandxLTZoTGE3RU5XTlVGc0E?oc=5"
-  },
-  {
-   "ts": "2026-10-20",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "人物动态通道 6 条（明细见各人物卡）",
-   "src": ""
-  },
-  {
-   "ts": "2026-10-21",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "Elon Musk 宣布向全美兒童派發 SpaceX 股份，總值高達 105 億美元 - HYPEBEAST",
-   "src": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMkRuLTNnaGxJbUtEUEcwaS1MNzhUbGJyT0hOREM0NzJtcU93SXI1X09VelFpdHZHNEh2WFlTZFExOXFKMkFOZEc4NXJXQVpMMHlFQm0tSnFvTnFRRERSNjJzeHJwSXo0eXNJYjJYVzJGeHBHUjRNbUctbHFUT1ZwWmtjT1k3TS1jcTdyajYtRVdRRHJid0I1ZGh2M0dXZzBGN1N6VzlkVjBZN3VoRW1fOF92RQ?oc=5"
-  },
-  {
-   "ts": "2026-10-21",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "Tesla and SpaceX Formed Committees to Discuss Potential Merger, Elon Musk Says -",
-   "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTAxR0tSVVByMkNYLTFmNWdmLWNGT3JmWEJsbkpEVUIweXdHQ0VZVzRCOXpsYmx2Z3ViYTIyd005RVdiREltLTkxZkl6UGVub0YwaWxJbWw4a1lUOVdfczRvLVI4N0RBZGFHd21ZU3l3NUk5WWFwTkg5VzdEWUNGQlZyNC14TkhWTnZ1Uk5aUm1TX2c2cnBNTTZ5QW9UQ2NZRnU4Q0dFem1XUno1Y0JkbVdvSF9KSlk?oc=5"
-  },
   {
    "ts": "2026-10-21",
    "rule": "R2",
@@ -4260,6 +4172,110 @@ window.MUSKINTEL_DATA = {
    "action": "降噪丢弃",
    "ev": "C",
    "title": "白名单外/与马斯克系无关/超限 182 条未入库",
+   "src": ""
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R3",
+   "action": "入库",
+   "ev": "C",
+   "title": "Elon Musk时隔3年访Tesla上海厂 肯定中国制造、FSD落地无进展 - DIGITIMES",
+   "src": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM25NdDh4ZXdZOU43UjkxNUVZTDVXY25tWjRZWHE5M1RCZXd0Qmw2cUpwb0x2OENkeXFzNWd2WXVNRXFjZ3dMTTdfbE5rUTJpYkUtMXpVaURTbnZBZTVGazZrRU9uYU14LUJyLURhbWhWMnVvTUNrSUtYWGVaVy1YWUxPZjh5U3RiMEdWeWluQ2hKMUVieFdncUlJekM?oc=5"
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R3",
+   "action": "入库",
+   "ev": "C",
+   "title": "Elon Musk质疑OpenAI产品吸引力 SpaceX无预期出售算力 - DIGITIMES",
+   "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOalFRVnNoU1V1QkhBdHVGUnlBT1MwbE5NczVEOFlld0hwX1l5eW80MVRsNTR5UHU2R0ZJaVJjRDRYVHhuMkhjeS1Cb3o1SV9BUldUdUhXbTRQbW9kUW9uR0FyeTFqbG1VNEFISmlsQ2xXc1RkVGE1cXB3cUdJWnN4dTVFeTJVUzltTDY0TTFGU3pjek5NcGtrTUZKMldVRjJQYWFUNnhuTQ?oc=5"
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R3",
+   "action": "入库",
+   "ev": "C",
+   "title": "支持Nvidia的Jensen Huang，这位新加坡亿万富翁Leo KoGuan是谁？ - The Business Times",
+   "src": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOWh6ZGFib0NCVDFpNWNUTjRMbVRoV0QyMFVSSWNESzhlUTJWYjNkb2p0X0U1OXJ0VTRJdDdnRE5iX1ZaTmJCSlVmWnZEWl9HLU1YbHBWalFDV3hJaHM4S0IxWkNoNEF0anM3dmFfZVZnNXc1UE9jUV9sVi0wY3lUazBjS2V0Q0NSWWNuQ1lSdkhCSHdRVFJxOHU4UkhQQlByX2NFdVZEV1ZoMXE4Wi15YnM1OXlCREJXakUtQU5sdk9SYk9uYUF3aWln?oc=5"
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R4",
+   "action": "跳过(账本已有同题)",
+   "ev": "-",
+   "title": "Elon Musk 宣佈 Tesla Model Y「七人座」版本即將正式投產 - Hypebeast CN",
+   "src": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGN3X0lUUUNWdGJoa2lTenktWlZLT0FqSW1aSTNGanNJWkdnWHk5a1loa1VwRnFWRXF4T0dKbXZ1d29kc21zaDVJLWxma3YxUXN3alhIYnMzOHgzSW1pQkxtOVlCT1NaMVlISW5odC1nVHRtUXhVWDN2XzNjTU1iNEprWWtHdEpOWkdWMlMzUDR4NW9v?oc=5"
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R4",
+   "action": "跳过(账本已有同题)",
+   "ev": "-",
+   "title": "為何 Tesla Cybertruck 會拖着 Elon Musk 迷因巨型雕塑？ - Hypebeast CN",
+   "src": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JTVI3MjNsV2MxZzItMFVmS19UOUhwcXhMT0hoak9ST3h4SmdmeElzYTRTNWFpaXhjbmtUZ1JEaWtjWWh1bXZ4TUVBZl9pR29sNE1RUklZaHplNnRJRXFjQjJlMnJtOFBhWEJ5MHpxZWtNajEzZjBhWlJ5WWU0QQ?oc=5"
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R4",
+   "action": "跳过(账本已有同题)",
+   "ev": "-",
+   "title": "马斯克公司Neuralink的“人脑晶片”植入一年后，瘫痪病人过得怎么样？ - BBC",
+   "src": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wUnVSaUtfRlgydjN3MDUxSEVqb2dPN1FvQ3hxSXliOW1JOElWUjlrX2g1cmVtb1Y0NzkyMUd0YVBncmc4cG9pME5CbFFkS2VGeEpiRnBEWENwQjJWWXdIRzllZVpQUdIBa0FVX3lxTE9JQ2lRcTNhYnNJT2x6LXdaWjU4QUNONzNGSWxvZU0xdS1RRWE2dlV3QjJJWmJ4bElDNW1zVlpIY2E5X3Rld1JxT0FCUGlNa19UYUJIemMzVXpnUG1DTHIzVlllT0RIUUdrdE8w?oc=5"
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R4",
+   "action": "跳过(账本已有同题)",
+   "ev": "-",
+   "title": "Elon Musk 證實最新一代 Tesla Roadster 車型極致加速數據 - Hypebeast CN",
+   "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTdROXp2UUstdXFvQUlGaHE0SkFnVFprblVDS0RobTdhTmVpMzBDS090TWhHS3JWTE5hYnYtREtnaGQtZlVnYlptUF9rMzFaLUtnUnF2cnRlcFZPTVpJTFFEaUM5cGxXZDVYcWRmdFVSY1NJMklOUkY3enEwS0NrUDJTWTd2cFpRUF9teU54MnkxUW1QMDN1d0hJd211dHdSbThFTTJWNGUyWU5IZ0c3dw?oc=5"
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R4",
+   "action": "跳过(账本已有同题)",
+   "ev": "-",
+   "title": "Elon Musk 宣佈 Tesla「全自動駕駛」功能價格調漲 - Hypebeast CN",
+   "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeDNVOVBVcTNrdnJodGhxbTZIUlVFdVk4Njk1Ty1ia0RPWnVxQXk4SnhWLXFza1JxamloUUgtRU5XRGlHVXV4R1RnaWZUVWFHMnJfWEZnc041UDNKYUdJM1NxbFhJdVdsTE1BMXdhdGpsaEhpRzgwX3ZTeG9UQ1pZeW5Xb1pjbzJuZ2d0MVJFUQ?oc=5"
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R4",
+   "action": "跳过(账本已有同题)",
+   "ev": "-",
+   "title": "Elon Musk 宣稱 Tesla 僱員不在乎學歷 - Hypebeast CN",
+   "src": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zdnJVT00wR1VRSW1KRno5elRyN3dXM1cxSWFld2JYa1NJVXNHQ21hZFUxRVN6YXJ3TkxxS2REZk5BYWlRT2JReHhYZGlKM1J4NXdxREctOFhYQTlQY3BTUHJCRFRONkhod2NNWExadlc2bjdURnFxRVN1WEhadw?oc=5"
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R3",
+   "action": "入库",
+   "ev": "C",
+   "title": "在华建厂受阻 特斯拉向特朗普求助 - DW.com",
+   "src": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbUR3RjB1VlFGMUFJX01iMk9FYVJuZWNKSVc5NmQ3UXdtTHRvVV9jMUtIazlaOGNXekZIWDFEZjlQSDBOOWJGNThFOVFfUGlIR1BwczZna2dxVzBMSHc0VjlSX0ZpZUpxWjBKMjNBTkNNR1N5ZG5EMldMNUMyQmNsRDJWRWtRRTc1R1ozbkI0Yk1OaFBjbzlDc09hbjd0QXNjTk0xZHQ2NlVWdW9DdTIzVVp0emhNdHVkS2syYzNZSVJ0bS1hQ1dXeGdvUkhDZ01wTVBhSDlRVFRDSklCLVZUMFhwOUFES3Jxb1ZfRWJ0SWt1N0s4cW1JdkZlVmZrd9IB_gFBVV95cUxNMjdzbWI1bk4zcDJpZWdjTkI5UWFjc3ZhZEFFRUhQZ2NfYkRKMnJLOFJOUTdOUW8wOURHclZsWDNYNE9LYlBiVkwzdUJ2ZkdjTjZVa3B0LVFwQWdMdUVkMVdMcVRsdF9xWXJaZ2o1dnM4WkNoODF5bEowYmZLOHpNOWJ5akI5R2hTQkVfeXNaT1pFbHgyRHIxVWdYUUNpb3pMRGZuVjB0X3ZCcnFvYnVlejVkOEkzR0w0OGpibFJDRktoM1VjTlJCQU54YnpMRFk1SVhVNVdWUzRuQlVvQVphMU1xaE5ORFoyLTc1TGxWcUtCNVd3Qy1TVnZ2YlpJdw?oc=5"
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R3",
+   "action": "入库",
+   "ev": "C",
+   "title": "特斯拉要求美国政府例外免关税 - DW.com",
+   "src": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNDZBRVpPTTl6NV9SS0dMc0I1UnQ1S2V3Y3U2QVN4TWFiQU1UQVc3cDR5emRUWnpjY0Q1eVVreXFJUnV0R0psVm5GX2hzRHJyX3ZzMkV5emhmaVhQWmprNEViZzB0NEgxVFV1dENFYm85Y3QxTExrb0xHTnBoekQ4TGRNYWhDX3c0VjY3NzVoMEtpUU5BSzFYa0xLVHZKLXZvOXV4VnlDNm8tUjI5aFE5OUdWQ0pkVktLdXdVTmFjQ01Yb2ZOaEFaTWdjOE9UQ2lHYmpKVmx5ZkNXc1EzVHg2Q3VHcmRBUDhlbUg1ZFNfOGbSAfABQVVfeXFMUHNwVFltNGZ4YkhiWkpfa1hZcjRGcGdTUTE5OGN3R0pZWnh4aWdDQXd4NGhRNnNDSE40M0ZEdkVOYnFqRDR4VS12bGVWRTJNajZIRkJ1bVoxanpOTFExY3F3ODlBTlB3b2EtQnppelFsQ25hWjlHeDFZdlhqWlpQZ3luNVdQWEREZzB5QWc0MS1vSEFXNGdXUzdHVlJzN1pWa1h4VUhvSjFfZFJVQlVhdHJlQmRiNE9DU2hZbWxSQ1VYaWE5UDlmOXBkeWpycEtFNlNIRWZTSG5WYlhOc0xUOEFabWVxQXk2X1JtMkhJeEpO?oc=5"
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R3",
+   "action": "入库",
+   "ev": "C",
+   "title": "人物动态通道 4 条（C 级归档，不上站）",
+   "src": ""
+  },
+  {
+   "ts": "2026-11-22",
+   "rule": "R7",
+   "action": "降噪丢弃",
+   "ev": "C",
+   "title": "白名单外/与马斯克系无关/超限 189 条未入库",
    "src": ""
   }
  ],
