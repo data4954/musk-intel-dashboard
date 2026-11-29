@@ -3,46 +3,46 @@
 window.MUSKINTEL_DATA = {
  "meta": {
   "schema_version": 2,
-  "generated_at": "2026-11-22T10:29:34+08:00",
+  "generated_at": "2026-11-29T11:09:24+08:00",
   "generator": "GitHub Actions · scripts/update.py",
   "note": "种子数据校准至2026-07-05；v2起由GitHub Actions全自动核实入库（规则R1-R6见scripts/update.py）",
-  "c_archive_count": 1688
+  "c_archive_count": 1692
  },
  "market": {
-  "asof": "2026-11-22",
+  "asof": "2026-11-29",
   "quotes": [
    {
     "sym": "TSLA",
     "name": "Tesla",
-    "price": 345.82,
-    "chg": -11.38,
+    "price": 400.0,
+    "chg": 6.83,
     "mcap": "≈$1.26T",
-    "src": "Yahoo 2026-11-22",
+    "src": "Yahoo 2026-11-29",
     "status": "green"
    },
    {
     "sym": "SPCX",
     "name": "SpaceX(含xAI)",
-    "price": 127.79,
-    "chg": -8.14,
+    "price": 133.59,
+    "chg": -3.5,
     "note": "2026-06-12 IPO 发行价≈$135",
-    "src": "Yahoo 2026-11-22",
+    "src": "Yahoo 2026-11-29",
     "status": "green"
    },
    {
     "sym": "BTC-USD",
     "name": "Bitcoin",
-    "price": 59708.99,
-    "chg": -5.2,
-    "src": "Yahoo 2026-11-22",
+    "price": 59321.62,
+    "chg": -1.75,
+    "src": "Yahoo 2026-11-29",
     "status": "green"
    },
    {
     "sym": "DOGE-USD",
     "name": "Dogecoin",
-    "price": 0.0549,
-    "chg": -6.69,
-    "src": "Yahoo 2026-11-22",
+    "price": 0.0565,
+    "chg": 0.86,
+    "src": "Yahoo 2026-11-29",
     "status": "green"
    }
   ],
@@ -535,6 +535,10 @@ window.MUSKINTEL_DATA = {
     {
      "d": "2026-11-22",
      "c": 345.82
+    },
+    {
+     "d": "2026-11-29",
+     "c": 400.0
     }
    ],
    "SPCX": [
@@ -1025,6 +1029,10 @@ window.MUSKINTEL_DATA = {
     {
      "d": "2026-11-22",
      "c": 127.79
+    },
+    {
+     "d": "2026-11-29",
+     "c": 133.59
     }
    ],
    "BTC-USD": [
@@ -1515,6 +1523,10 @@ window.MUSKINTEL_DATA = {
     {
      "d": "2026-11-22",
      "c": 59708.99
+    },
+    {
+     "d": "2026-11-29",
+     "c": 59321.62
     }
    ],
    "DOGE-USD": [
@@ -2005,6 +2017,10 @@ window.MUSKINTEL_DATA = {
     {
      "d": "2026-11-22",
      "c": 0.0549
+    },
+    {
+     "d": "2026-11-29",
+     "c": 0.0565
     }
    ]
   }
@@ -2689,7 +2705,7 @@ window.MUSKINTEL_DATA = {
    "items": [
     {
      "k": "招聘岗位计数(按公司×职能)",
-     "v": "SpaceX 2845 · xAI 299 在招（2026-11-22；Tesla 无免费接口）",
+     "v": "SpaceX 2891 · xAI 300 在招（2026-11-29；Tesla 无免费接口）",
      "st": "green",
      "src": "Greenhouse API·每周自动",
      "feeds": [
@@ -2793,7 +2809,7 @@ window.MUSKINTEL_DATA = {
     },
     {
      "k": "FEC捐款流向",
-     "v": "近90天 $237,966,369／13笔，最新 2026-09-30（A:FEC）",
+     "v": "近90天 $224,566,369／12笔，最新 2026-09-30（A:FEC）",
      "st": "green",
      "src": "FEC API·每周自动(试点)",
      "feeds": [
@@ -3272,7 +3288,7 @@ window.MUSKINTEL_DATA = {
   }
  },
  "health": {
-  "last_run": "2026-11-22 10:29",
+  "last_run": "2026-11-29 11:09",
   "sources": {
    "yahoo": "green",
    "edgar": "green",
@@ -3292,48 +3308,32 @@ window.MUSKINTEL_DATA = {
  },
  "launches": [
   {
-   "name": "Falcon 9 Block 5 | USSF-317",
-   "net": "2026-11-21T04:20:35Z",
-   "status": "Launch Successful"
-  },
-  {
-   "name": "Falcon 9 Block 5 | NROL-136",
-   "net": "2026-11-22T12:23:56Z",
-   "status": "Go for Launch"
-  },
-  {
-   "name": "Falcon 9 Block 5 | USSF-266",
-   "net": "2026-11-24T15:55:00Z",
+   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
+   "net": "2026-11-29T15:47:23Z",
    "status": "Go for Launch"
   },
   {
    "name": "Falcon 9 Block 5 | USSF-380",
-   "net": "2026-11-29T04:39:00Z",
+   "net": "2026-11-30T02:26:00Z",
    "status": "Go for Launch"
   },
   {
-   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-   "net": "2026-11-29T15:50:00Z",
+   "name": "Falcon 9 Block 5 | NROL-132",
+   "net": "2026-12-02T20:30:00Z",
+   "status": "To Be Confirmed"
+  },
+  {
+   "name": "Falcon 9 Block 5 | CHORUS",
+   "net": "2026-12-04T12:55:00Z",
    "status": "Go for Launch"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "To Be Determined"
   }
  ],
  "audit": [
-  {
-   "ts": "2026-10-21",
-   "rule": "R2",
-   "action": "入库",
-   "ev": "B",
-   "title": "We Are In Inflection Moment for SpaceX, CEO Elon Musk Says - 富途牛牛",
-   "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWmdLTDJucHhOaVJVSDd4YW9wZjBXc083VVFBd09yc2swbWdwdDk0QjJVclBtYUNYT2JKYUNYNHc2akcwRU55anZWR3ozbHl0VFJqWUxIX3NMaTNCRGg4UGFyeU91N0NMNzBVc2kxVHBScjAtdF94alZaWVU2YVZlaVhrbWE4YjgzN3ZLX3F5QU8zVmV1a2ww?oc=5"
-  },
-  {
-   "ts": "2026-10-21",
-   "rule": "R3",
-   "action": "入库",
-   "ev": "C",
-   "title": "马斯克飞行Roadster演示引发加密交易所Hyperliquid对特斯拉（TSLA）股票的押注热潮 - CoinDesk",
-   "src": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMnZLbTU3SHBQTHItRDYtM29nQ041UGNjSm9pOGpHVmtNYWVsUTM0bURZb0o4c2xBclJ6dzFUdWJCVXRzbkFFdXJPbEFzZkZkd21KcHRLMVFRUU5Pekt3c09kVjFYTWF1dThfaFZCcTA3TFpqX2lkQ1VfZ21IUkVnSkxWQzhqZEtraDZjLVJvX1I4cmp5cDhjSTdNYS02S2hteW0ta29VNmdPamRzUXNETnpjVEtZdkxSZ21OOUhYVXc3SDVxTEF3VEl6UjlhVnhNQk1qX1I0NUpQcUZsOW5XeDhVR0dpdzloZ3RB?oc=5"
-  },
   {
    "ts": "2026-10-21",
    "rule": "R3",
@@ -4276,6 +4276,22 @@ window.MUSKINTEL_DATA = {
    "action": "降噪丢弃",
    "ev": "C",
    "title": "白名单外/与马斯克系无关/超限 189 条未入库",
+   "src": ""
+  },
+  {
+   "ts": "2026-11-29",
+   "rule": "R3",
+   "action": "入库",
+   "ev": "C",
+   "title": "人物动态通道 4 条（C 级归档，不上站）",
+   "src": ""
+  },
+  {
+   "ts": "2026-11-29",
+   "rule": "R7",
+   "action": "降噪丢弃",
+   "ev": "C",
+   "title": "白名单外/与马斯克系无关/超限 164 条未入库",
    "src": ""
   }
  ],
